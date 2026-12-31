@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tripora - Tour Packages</title>
+
+
+<style>
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #e9e9e9;
+}
+
+
+/* MAIN SECTION */
+
+.package-section {
+
+    width: 94%;
+    margin: 40px auto;
+
+    padding: 55px 45px;
+
+    background:
+    linear-gradient(rgba(255,255,255,0.88),
+    rgba(255,255,255,0.80)),
+    url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600");
+
+    background-size: cover;
+    background-position: center;
+
+    border-radius: 5px;
+
+}
+
+
+/* HEADING */
+
+.heading {
+      text-align: center;
+    margin-bottom: 55px;
+
+}
+
+.heading h1 {
+
+    font-size: 36px;
+    font-weight: bold;
+    color: #20232a;
+
+}
+
+.heading h1 span {
+
+    color: #2674d9;
+
+}
+
+.heading p {
+
+    margin-top: 15px;
+    color: #555;
+    font-size: 16px;
+
+}
+
+
+/* PACKAGE CONTAINER */
+
+.package-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 18px;
+
+}
+
+
+/* PACKAGE CARD */
+
+.package-card {
+
+    background: white;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+
+    transition: 0.3s;
+
+}
+
+.package-card:hover {
+
+    transform: translateY(-10px);
+
+    box-shadow: 0 12px 25px rgba(0,0,0,0.20);
+
+}
+
+
+/* IMAGE */
+
+.package-image {
+
+    height: 210px;
+
+    position: relative;
+
+}
+
+.package-image img {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+
+/* BADGE */
+
+.badge {
+
+    position: absolute;
+
+    top: 12px;
+    left: 12px;
+
+    background: #a5f080;
+
+    color: #145c20;
+
+    padding: 10px;
+
+    border-radius: 50%;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    text-align: center;
+
+}
+
+
+/* PACKAGE CONTENT */
+
+.package-content {
+
+    padding: 15px;
+
+}
+
+.package-content h2 {
+
+    font-size: 17px;
+
+    margin-bottom: 10px;
+
+    color: #222;
+
+}
+
+.description {
+
+    font-size: 13px;
+
+    color: #666;
+
+    line-height: 1.6;
+
+    min-height: 62px;
+
+}
+
+
+/* DIVIDER */
+
+hr {
+
+    border: none;
+
+    border-top: 1px solid #eee;
+
+    margin: 15px 0;
+
+}
+
+
+/* PACKAGE DETAILS */
+
+.details p {
+
+    font-size: 13px;
+
+    color: #444;
+
+    margin-bottom: 12px;
+
+    line-height: 1.4;
+
+}
+
+.details span {
+
+    color: #72b85b;
+
+    font-size: 17px;
+
+    margin-right: 7px;
+
+}
+
+
+/* PRICE */
+
+.price {
+
+    margin: 18px 0;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    color: #222;
+
+}
+
+.price small {
+
+    font-size: 12px;
+
+    font-weight: normal;
+
+    color: #999;
+
+}
+
+
+/* BUTTONS */
+
+.buttons {
+
+    display: flex;
+
+    gap: 8px;
+
+    margin-top: 15px;
+
+}
+
+.buttons a {
+
+    text-decoration: none;
+
+    text-align: center;
+
+    padding: 11px 8px;
+
+    border-radius: 25px;
+
+    font-size: 13px;
+
+    flex: 1;
+
+    transition: 0.3s;
+
+}
+
+.choose {
+
+    background: #2677e9;
+
+    color: white;
+
+}
+
+.choose:hover {
+
+    background: #1455ad;
+
+}
+
+.view {
+
+    background: white;
+
+    color: #333;
+
+    border: 1px solid #ddd;
+
+}
+
+.view:hover {
+
+    background: #eeeeee;
+
+}
+
+
+/* FOOTER TEXT */
+
+.footer-text {
+
+    text-align: center;
+
+    color: white;
+
+    font-size: 14px;
+
+    margin-top: 60px;
+
+    text-shadow: 1px 1px 3px #333;
+
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1050px) {
+
+    .package-container {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .package-section {
+
+        padding: 35px 18px;
+
+    }
+
+    .package-container {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .heading h1 {
+
+        font-size: 27px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<section class="package-section">
+
+
+<!-- HEADING -->
+
+<div class="heading">
+
+    <h1>CHOOSE YOUR <span>PACKAGE</span></h1>
+
+    <p>
+    Find the Perfect Travel Adventure for You.
+       Customizable Tours to Suit Every Traveler.
+    </p>
+
+</div>
+
+
+
+<!-- PACKAGE CARDS -->
+
+<div class="package-container">
+
+
+<!-- PACKAGE 1 -->
+
+<div class="package-card">
+
+    <div class="package-image">
+
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600"
+        alt="Mountain Sunset">
+
+    </div>
+
+    <div class="package-content">
+
+        <h2>HILL STATION TOUR</h2>
+        <a href="hillstation.html">hillstation</a>
+
+        <p class="description">
+        Experience beautiful mountains and stunning
+        sunsets on an unforgettable journey.
+        </p>
+
+        <hr>
+
+        <div class="details">
+
+            <p><span>◷</span> 3 destinations with 1 day tour</p>
+
+            <p><span>♧</span> Pickup from Pune</p>
+
+            <p><span>✿</span> Meals included</p>
+
+        </div>
+
+        <hr>
+
+        <div class="price">
+            $100 <small>(₹8,500)</small>
+        </div>
+
+        <div class="buttons">
+
+            <a href="#" class="choose">Choose</a>
+
+            <a href="#" class="view">View Details</a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- PACKAGE 2 -->
+
+<div class="package-card">
+
+    <div class="package-image">
+
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600"
+        alt="Mountain Adventure">
+
+        <div class="badge">
+            TOP<br>TOUR
+        </div>
+
+    </div>
+
+    <div class="package-content">
+
+        <h2>MOUNTAIN ADVENTURE</h2>
+        <ul>
+        <li><a href="adventure_tours.html">adventure_tours</a></li>
+        <li><a href="family_tours.html">family_tours</a></li>
+    </ul>
+
+        <p class="description">
+        Explore majestic mountains and enjoy
+        an exciting adventure with friends.
+        </p>
+
+        <hr>
+
+        <div class="details">
+
+            <p><span>◷</span> 5 destinations with 1 day tour</p>
+
+            <p><span>♧</span> Pickup from Pune</p>
+
+            <p><span>✿</span> Meals included</p>
+
+        </div>
+
+        <hr>
+
+        <div class="price">
+            $180 <small>(₹15,000)</small>
+        </div>
+
+        <div class="buttons">
+
+            <a href="#" class="choose">Choose</a>
+
+            <a href="#" class="view">View Details</a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- PACKAGE 3 -->
+
+<div class="package-card">
+
+    <div class="package-image">
+
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600"
+        alt="Nature Picnic">
+
+    </div>
+
+    <div class="package-content">
+
+        <h2>NATURE PICNIC</h2>
+
+        <p class="description">
+        Enjoy a relaxing getaway surrounded by
+        beautiful nature and peaceful scenery.
+        </p>
+
+        <hr>
+
+        <div class="details">
+
+            <p><span>◷</span> 7 destinations with 2 days tour</p>
+
+            <p><span>♧</span> Pickup from Pune</p>
+
+            <p><span>✿</span> Meals included</p>
+
+        </div>
+
+        <hr>
+
+        <div class="price">
+            $210 <small>(₹18,000)</small>
+        </div>
+
+        <div class="buttons">
+
+            <a href="#" class="choose">Choose</a>
+
+            <a href="#" class="view">View Details</a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- PACKAGE 4 -->
+
+<div class="package-card">
+
+    <div class="package-image">
+             <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=600"
+        alt="Travel Experience">
+
+        <div class="badge">
+            TOP<br>TOUR
+        </div>
+
+    </div>
+
+    <div class="package-content">
+
+        <h2>GRAND EXPERIENCE</h2>
+
+        <p class="description">
+        Create unforgettable memories with
+        an extraordinary travel experience.
+        </p>
+
+        <hr>
+
+        <div class="details">
+
+            <p><span>◷</span> 12 destinations with 3 days tour</p>
+
+            <p><span>♧</span> Pickup from Pune</p>
+
+            <p><span>✿</span> Meals included</p>
+
+        </div>
+
+        <hr>
+
+        <div class="price">
+            $280 <small>(₹23,500)</small>
+        </div>
+
+        <div class="buttons">
+
+            <a href="#" class="choose">Choose</a>
+
+            <a href="#" class="view">View Details</a>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+</div>
+
+
+<!-- FOOTER -->
+
+<div class="footer-text">
+
+    Prices may vary during holidays and peak seasons.
+
+</div>
+
+
+</section>
+
+
+</body>
+
+</html>

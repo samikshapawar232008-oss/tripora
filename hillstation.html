@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Popular Hill Stations - Explore The World</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #effaf7;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: #007e6d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+header p {
+    margin-top: 8px;
+}
+
+/* Navigation */
+nav {
+    background: #005f52;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+/* Main Section */
+.main {
+      text-align: center;
+    padding: 30px 15px;
+}
+
+.main h2 {
+    color: #007e6d;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.main p {
+    line-height: 1.6;
+}
+
+/* Hill Station Cards */
+.places {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px 5%;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 12px #0002;
+    padding-bottom: 18px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #007e6d;
+    margin: 15px;
+}
+
+.card p {
+    font-size: 14px;
+    margin: 8px;
+    line-height: 1.5;
+}
+
+.price {
+    color: #007e6d;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background: #007e6d;
+    color: white;
+    padding: 10px 22px;
+    margin-top: 12px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #004f44;
+}
+
+/* Why Visit */
+.features {
+    background: #d9f1e9;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 25px;
+}
+
+.features h2 {
+    color: #007e6d;
+    margin-bottom: 15px;
+}
+
+.features p {
+    line-height: 2;
+}
+
+/* Footer */
+footer {
+    background: #007e6d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Mobile Responsive */
+@media(max-width: 650px) {
+    .places {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+    <h1>Explore The World 🌍</h1>
+    <p>Your Journey, Our Responsibility</p>
+</header>
+
+<!-- Navigation -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="family.html">Family Tour</a>
+    <a href="adventure.html">Adventure Tours</a>
+    <a href="hillstation.html">Hill Stations</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact Us</a>
+</nav>
+
+<!-- Main Heading -->
+<section class="main">
+
+    <h2>Popular Hill Stations ⛰️</h2>
+
+    <p>
+        Discover beautiful mountains, green valleys,
+        waterfalls and peaceful destinations.
+        Enjoy your holidays with Explore The World!
+    </p>
+
+</section>
+
+<!-- Hill Station Packages -->
+<section class="places">
+
+    <!-- Manali -->
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600"
+        alt="Manali">
+
+        <h3>🏔️ Manali</h3>
+
+        <p>Location: Himachal Pradesh</p>
+
+        <p>Attractions: Solang Valley, Hadimba Temple</p>
+
+        <p>Best Time: March to June</p>
+
+        <p class="price">Starting ₹8,000</p>
+
+        <a href="contact.html" class="btn">Book Now</a>
+
+    </div>
+
+    <!-- Shimla -->
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600"
+        alt="Shimla">
+
+        <h3>🌲 Shimla</h3>
+
+        <p>Location: Himachal Pradesh</p>
+<p>Attractions: Mall Road, The Ridge</p>
+
+        <p>Best Time: March to June</p>
+
+        <p class="price">Starting ₹7,500</p>
+
+        <a href="contact.html" class="btn">Book Now</a>
+
+    </div>
+
+    <!-- Mahabaleshwar -->
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=600"
+        alt="Mahabaleshwar">
+
+        <h3>🌳 Mahabaleshwar</h3>
+
+        <p>Location: Maharashtra</p>
+
+        <p>Attractions: Venna Lake, Arthur's Seat</p>
+
+        <p>Best Time: October to June</p>
+
+        <p class="price">Starting ₹4,500</p>
+
+        <a href="contact.html" class="btn">Book Now</a>
+
+    </div>
+
+    <!-- Ooty -->
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600"
+        alt="Ooty">
+
+        <h3>🌿 Ooty</h3>
+
+        <p>Location: Tamil Nadu</p>
+
+        <p>Attractions: Ooty Lake, Botanical Garden</p>
+
+        <p>Best Time: October to June</p>
+
+        <p class="price">Starting ₹6,000</p>
+
+        <a href="contact.html" class="btn">Book Now</a>
+
+    </div>
+
+    <!-- Munnar -->
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600"
+        alt="Munnar">
+
+        <h3>🍃 Munnar</h3>
+
+        <p>Location: Kerala</p>
+
+        <p>Attractions: Tea Gardens, Eravikulam</p>
+
+        <p>Best Time: September to March</p>
+
+        <p class="price">Starting ₹7,000</p>
+
+        <a href="contact.html" class="btn">Book Now</a>
+
+    </div>
+
+    <!-- Kashmir -->
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=600"
+        alt="Kashmir">
+
+        <h3>❄️ Kashmir</h3>
+
+        <p>Location: Jammu and Kashmir</p>
+
+        <p>Attractions: Gulmarg, Dal Lake</p>
+
+        <p>Best Time: March to October</p>
+
+        <p class="price">Starting ₹10,000</p>
+
+        <a href="contact.html" class="btn">Book Now</a>
+
+    </div>
+
+</section>
+
+<!-- Why Visit -->
+<section class="features">
+
+    <h2>Why Visit Hill Stations?</h2>
+
+    <p>✔️ Enjoy Fresh Air and Natural Beauty</p>
+    <p>✔️ Experience Beautiful Mountain Views</p>
+    <p>✔️ Relax in a Peaceful Environment</p>
+    <p>✔️ Explore Waterfalls and Green Valleys</p>
+    <p>✔️ Enjoy Memorable Family Holidays</p>
+
+</section>
+
+<!-- Footer -->
+<footer>
+
+    <h2>Explore The World 🌍</h2>
+
+    <p>Your Journey, Our Responsibility</p>
+
+    <p>Contact: +91 9876543210</p>
+
+    <p>© 2026 Explore The World. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>

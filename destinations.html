@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tripora - Popular Destinations</title>
+
+<style>
+
+/* GENERAL CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #fff8f5;
+    color: #222;
+}
+
+
+/* DESTINATION SECTION */
+
+.destinations {
+    padding: 70px 6%;
+}
+
+
+/* HEADING */
+
+.heading {
+    text-align: center;
+    margin-bottom: 85px;
+}
+
+.heading h1 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.heading p {
+    font-size: 16px;
+    color: #666;
+}
+
+
+/* DESTINATION GRID */
+
+.destination-container {
+
+    display: grid;
+     grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+
+}
+
+
+/* DESTINATION CARD */
+
+.destination-card {
+
+    background-color: white;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.10);
+
+    transition: 0.3s;
+
+}
+
+
+.destination-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+
+}
+
+
+/* DESTINATION IMAGE */
+
+.destination-card img {
+
+    width: 100%;
+
+    height: 270px;
+
+    object-fit: cover;
+
+    display: block;
+
+}
+
+
+/* CARD DETAILS */
+
+.destination-info {
+
+    padding: 12px 15px;
+
+}
+
+
+.destination-info p {
+
+    font-size: 15px;
+
+    margin-bottom: 8px;
+
+    color: #444;
+
+}
+
+
+.destination-info .location {
+
+    font-size: 17px;
+
+}
+
+
+.destination-info .rating {
+
+    font-size: 14px;
+
+}
+
+
+/* ARROW */
+
+.arrow {
+
+    float: right;
+
+    font-size: 25px;
+
+    color: #333;
+
+    text-decoration: none;
+
+}
+
+
+/* SEE MORE BUTTON */
+
+.see-more {
+
+    display: block;
+
+    width: fit-content;
+
+    margin: 45px auto 0;
+
+    padding: 12px 30px;
+
+    background-color: #ffd2bd;
+
+    color: #333;
+
+    text-decoration: none;
+
+    border-radius: 25px;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+
+}
+
+
+.see-more:hover {
+
+    background-color: #ffad8a;
+
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .destination-container {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    .destination-container {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .heading h1 {
+
+        font-size: 25px;
+
+    }
+
+    .destination-card img {
+
+        height: 240px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<section class="destinations">
+
+
+    <!-- HEADING -->
+
+    <div class="heading">
+
+        <h1>
+            Travel to the World's Most Popular Places
+        </h1>
+
+        <p>
+            Your next adventure starts here.
+        </p>
+
+    </div>
+
+
+
+    <!-- DESTINATION CARDS -->
+
+    <div class="destination-container">
+
+
+        <!-- ITALY -->
+
+        <div class="destination-card">
+
+            <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=600"
+            alt="Italy">
+
+            <div class="destination-info">
+
+                <p class="location">📍 Italy</p>
+
+                <p>◆ From $690</p>
+
+                <p class="rating">★ 4.7</p>
+
+                <a href="#" class="arrow">↗️</a>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ABU DHABI -->
+
+        <div class="destination-card">
+
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600"
+            alt="Abu Dhabi">
+
+            <div class="destination-info">
+
+                <p class="location">📍 Abu Dhabi</p>
+
+                <p>◆ From $450</p>
+
+                <p class="rating">★ 4.8</p>
+
+                <a href="#" class="arrow">↗️</a>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- CHINA -->
+
+        <div class="destination-card">
+
+            <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=600"
+            alt="China">
+
+            <div class="destination-info">
+                   <p class="location">📍 China</p>
+
+                <p>◆ From $720</p>
+
+                <p class="rating">★ 4.6</p>
+
+                <a href="#" class="arrow">↗️</a>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- AUSTRALIA -->
+
+        <div class="destination-card">
+
+            <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=600"
+            alt="Australia">
+
+            <div class="destination-info">
+
+                <p class="location">📍 Australia</p>
+
+                <p>◆ From $410</p>
+
+                <p class="rating">★ 4.5</p>
+
+                <a href="#" class="arrow">↗️</a>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- THAILAND -->
+
+        <div class="destination-card">
+
+            <img src="https://images.unsplash.com/photo-1509233725247-49e657c54213?w=600"
+            alt="Thailand">
+
+            <div class="destination-info">
+
+                <p class="location">📍 Thailand</p>
+
+                <p>◆ From $850</p>
+
+                <p class="rating">★ 4.7</p>
+
+                <a href="#" class="arrow">↗️</a>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- SRI LANKA -->
+
+        <div class="destination-card">
+
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600"
+            alt="Sri Lanka">
+
+            <div class="destination-info">
+
+                <p class="location">📍 Sri Lanka</p>
+
+                <p>◆ From $590</p>
+
+                <p class="rating">★ 4.9</p>
+
+                <a href="#" class="arrow">↗️</a>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- SINGAPORE -->
+
+        <div class="destination-card">
+
+            <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=600"
+            alt="Singapore">
+
+            <div class="destination-info">
+
+                <p class="location">📍 Singapore</p>
+
+                <p>◆ From $960</p>
+
+                <p class="rating">★ 4.9</p>
+
+                <a href="#" class="arrow">↗️</a>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- SPAIN -->
+
+        <div class="destination-card">
+
+            <img src="https://images.unsplash.com/photo-1583422409516-2895a77efded?w=600"
+            alt="Spain">
+
+            <div class="destination-info">
+
+                <p class="location">📍 Spain</p>
+
+                <p>◆ From $690</p>
+
+                <p class="rating">★ 4.7</p>
+
+                <a href="#" class="arrow">↗️</a>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- SEE MORE BUTTON -->
+
+    <a href="#" class="see-more">See More</a>
+
+
+</section>
+
+
+</body>
+
+</html>

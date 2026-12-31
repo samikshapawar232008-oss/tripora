@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Family Tour Packages</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #effaf7;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: #007e6d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+header p {
+    margin-top: 8px;
+}
+
+/* Navigation */
+nav {
+    background: #005f52;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+/* Main heading */
+.main {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.main h2 {
+    color: #007e6d;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.main p {
+    line-height: 1.6;
+}
+
+/* Package cards */
+.packages {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px 5%;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #0002;
+    text-align: center;
+    padding-bottom: 18px;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #007e6d;
+    margin: 15px;
+}
+
+.card p {
+    font-size: 14px;
+    margin: 8px;
+    line-height: 1.5;
+}
+
+.price {
+    color: #007e6d;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.btn {
+    display: inline-block;
+    background: #007e6d;
+    color: white;
+    padding: 10px 22px;
+    margin-top: 12px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #004f44;
+}
+
+/* Why choose us */
+.features {
+    background: #d9f1e9;
+    padding: 30px 15px;
+    text-align: center;
+    margin-top: 25px;
+}
+
+.features h2 {
+    color: #007e6d;
+    margin-bottom: 15px;
+}
+
+.features p {
+    line-height: 2;
+}
+
+/* Footer */
+footer {
+    background: #007e6d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+@media(max-width: 650px) {
+    .packages {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Explore The World 🌍</h1>
+    <p>Your Journey, Our Responsibility</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="family.html">Family Tour</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact Us</a>
+</nav>
+
+<section class="main">
+    <h2>Special Family Tour Packages</h2>
+
+    <p>
+        Create beautiful memories with your family!
+        Enjoy amazing destinations, comfortable stays
+        and exciting activities with us.
+    </p>
+</section>
+
+<section class="packages">
+
+    <!-- Beach Holiday -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600"
+        alt="Beach Holiday">
+
+        <h3>🏖️ Beach Holiday</h3>
+
+        <p>Enjoy beautiful beaches and sunset views.</p>
+        <p>Duration: 4 Nights / 5 Days</p>
+        <p class="price">Starting ₹12,000</p>
+
+        <a href="contact.html" class="btn">Book Now</a>
+    </div>
+
+    <!-- Mountain Holiday -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600"
+        alt="Mountain Holiday">
+
+        <h3>🏔️ Mountain Holiday</h3>
+
+        <p>Explore mountains, snowfall and nature.</p>
+        <p>Duration: 5 Nights / 6 Days</p>
+        <p class="price">Starting ₹15,000</p>
+
+        <a href="contact.html" class="btn">Book Now</a>
+    </div>
+
+    <!-- Island Holiday -->
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1533104816931-20fa691ff6ca?w=600"
+          alt="Island Holiday">
+
+        <h3>🏝️ Island Holiday</h3>
+
+        <p>Enjoy boat rides and beautiful island views.</p>
+        <p>Duration: 5 Nights / 6 Days</p>
+        <p class="price">Starting ₹18,000</p>
+
+        <a href="contact.html" class="btn">Book Now</a>
+    </div>
+
+</section>
+
+<section class="features">
+
+    <h2>Why Choose Our Family Tours?</h2>
+
+    <p>✔️ Comfortable Family Accommodation</p>
+    <p>✔️ Affordable Tour Packages</p>
+    <p>✔️ Safe and Enjoyable Travel</p>
+    <p>✔️ Experienced Tour Guides</p>
+    <p>✔️ Special Activities for Kids</p>
+
+</section>
+
+<footer>
+    <h3>Explore The World 🌍</h3>
+    <p>Your Journey, Our Responsibility</p>
+    <p>Contact: +91 9876543210</p>
+    <p>© 2026 Explore The World. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

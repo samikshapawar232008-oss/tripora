@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Adventure Tours - Explore The World</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #effaf7;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #007e6d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+header p {
+    margin-top: 8px;
+}
+
+/* Navigation */
+nav {
+    background-color: #005f52;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+/* Main Section */
+.main {
+       text-align: center;
+    padding: 30px 15px;
+}
+
+.main h2 {
+    color: #007e6d;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.main p {
+    line-height: 1.6;
+}
+
+/* Adventure Cards */
+.tours {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px 5%;
+}
+
+.card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 12px #0002;
+    padding-bottom: 18px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #007e6d;
+    margin: 15px;
+}
+
+.card p {
+    font-size: 14px;
+    margin: 8px;
+    line-height: 1.5;
+}
+
+.price {
+    color: #007e6d;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background-color: #007e6d;
+    color: white;
+    padding: 10px 22px;
+    margin-top: 12px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #004f44;
+}
+
+/* Why Choose Us */
+.features {
+    background-color: #d9f1e9;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 25px;
+}
+
+.features h2 {
+    color: #007e6d;
+    margin-bottom: 15px;
+}
+
+.features p {
+    line-height: 2;
+}
+
+/* Footer */
+footer {
+    background-color: #007e6d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Mobile Responsive */
+@media(max-width: 650px) {
+    .tours {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+    <h1>Explore The World 🌍</h1>
+    <p>Your Journey, Our Responsibility</p>
+</header>
+
+<!-- Navigation -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="family.html">Family Tour</a>
+    <a href="adventure.html">Adventure Tours</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact Us</a>
+</nav>
+
+<!-- Main Heading -->
+<section class="main">
+
+    <h2>Adventure Tours 🏕️</h2>
+
+    <p>
+        Explore the beauty of nature and experience
+        exciting adventures with us!
+        Discover new places and create unforgettable memories.
+    </p>
+
+</section>
+
+<!-- Adventure Packages -->
+<section class="tours">
+
+    <!-- Trekking -->
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?w=600"
+        alt="Trekking">
+
+        <h3>🥾 Trekking</h3>
+
+        <p>Explore beautiful mountains and nature trails.</p>
+
+        <p>Duration: 2 Days / 1 Night</p>
+
+        <p class="price">Starting ₹3,000</p>
+
+        <a href="contact.html" class="btn">Book Now</a>
+
+    </div>
+
+    <!-- Camping -->
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=600"
+        alt="Camping">
+
+        <h3>🏕️ Camping</h3>
+
+        <p>Enjoy tents, bonfires and beautiful starry nights.</p>
+
+        <p>Duration: 2 Days / 1 Night</p>
+    <p class="price">Starting ₹2,500</p>
+
+        <a href="contact.html" class="btn">Book Now</a>
+
+    </div>
+
+    <!-- River Rafting -->
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1530866495561-507c9faab2ed?w=600"
+        alt="River Rafting">
+
+        <h3>🚣 River Rafting</h3>
+
+        <p>Enjoy an exciting river adventure with trained guides.</p>
+
+        <p>Duration: 1 Day</p>
+
+        <p class="price">Starting ₹2,000</p>
+
+        <a href="contact.html" class="btn">Book Now</a>
+
+    </div>
+
+    <!-- Wildlife Safari -->
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=600"
+        alt="Wildlife Safari">
+
+        <h3>🦁 Wildlife Safari</h3>
+
+        <p>Discover wildlife and explore beautiful forests.</p>
+
+        <p>Duration: 2 Days / 1 Night</p>
+
+        <p class="price">Starting ₹4,500</p>
+
+        <a href="contact.html" class="btn">Book Now</a>
+
+    </div>
+
+    <!-- Mountain Adventure -->
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600"
+        alt="Mountain Adventure">
+
+        <h3>⛰️ Mountain Adventure</h3>
+
+        <p>Enjoy scenic mountain views and guided outdoor activities.</p>
+
+        <p>Duration: 3 Days / 2 Nights</p>
+
+        <p class="price">Starting ₹5,000</p>
+
+        <a href="contact.html" class="btn">Book Now</a>
+
+    </div>
+
+    <!-- Nature Exploration -->
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=600"
+        alt="Nature Exploration">
+
+        <h3>🌳 Nature Exploration</h3>
+
+        <p>Explore green forests, waterfalls and scenic landscapes.</p>
+
+        <p>Duration: 2 Days / 1 Night</p>
+
+        <p class="price">Starting ₹3,500</p>
+
+        <a href="contact.html" class="btn">Book Now</a>
+
+    </div>
+
+</section>
+
+<!-- Why Choose Us -->
+<section class="features">
+
+    <h2>Why Choose Our Adventure Tours?</h2>
+
+    <p>✔️ Experienced Tour Guides</p>
+    <p>✔️ Comfortable Accommodation</p>
+    <p>✔️ Affordable Tour Packages</p>
+    <p>✔️ Safety Guidance and Equipment</p>
+    <p>✔️ Beautiful Adventure Destinations</p>
+
+</section>
+
+<!-- Footer -->
+<footer>
+
+    <h2>Explore The World 🌍</h2>
+
+    <p>Your Journey, Our Responsibility</p>
+
+    <p>Contact: +91 9876543210</p>
+
+    <p>© 2026 Explore The World. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>

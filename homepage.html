@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tripora - Tours and Travels</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5faff;
+    color: #222;
+}
+
+/* NAVBAR */
+
+nav {
+    width: 100%;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: yellow;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: yellow;
+}
+
+.login button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+.signup {
+    background: white;
+}
+
+.login-btn {
+    background: #3478f6;
+    color: white;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 750px;
+    background:
+    linear-gradient(rgba(0,70,130,.20),rgba(0,70,130,.15)),
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e")
+    center/cover no-repeat;
+    padding: 190px 8% 100px;
+    color: white;
+}
+
+.hero h3 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    max-width: 850px;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #ffdc00;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 2;
+    max-width: 700px;
+    color: #073b61;
+    font-weight: bold;
+}
+
+/* SEARCH BOX */
+
+.search-box {
+    background: white;
+    color: #222;
+    margin-top: 65px;
+    max-width: 1050px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px #0002;
+}
+
+.tabs {
+    display: flex;
+}
+
+.tabs div {
+    padding: 18px 35px;
+    background: #eee;
+    font-weight: bold;
+}
+
+.tabs div:first-child {
+    background: white;
+    color: #3478f6;
+}
+
+.search-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search-field {
+    padding: 25px;
+    flex: 1;
+}
+
+.search-field h4 {
+    margin-bottom: 18px;
+}
+
+.search-field input,
+.search-field select {
+    border: none;
+    outline: none;
+    color: #777;
+    font-size: 15px;
+    width: 100%;
+    background: white;
+}
+
+.search-button {
+    background: #3478f6;
+    color: white;
+    padding: 55px 40px;
+    border: none;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+/* COMMON SECTION */
+
+section {
+    padding: 80px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 36px;
+    color: #123b65;
+    margin-bottom: 12px;
+}
+
+.section-title p {
+    color: #777;
+    font-size: 16px;
+}
+
+/* DESTINATIONS */
+
+.destination-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.destination-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #0001;
+    transition: .3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-8px);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.destination-card div {
+    padding: 20px;
+}
+
+.destination-card h3 {
+    color: #123b65;
+    margin-bottom: 10px;
+}
+
+.destination-card p {
+    color: #777;
+    line-height: 1.5;
+}
+
+/* SERVICES */
+
+.services {
+    background: #eaf5ff;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+.service-card .icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    margin-bottom: 12px;
+    color: #123b65;
+}
+
+.service-card p {
+    color: #777;
+    line-height: 1.5;
+}
+
+/* ABOUT */
+
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-container img {
+    width: 50%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.about-text h2 {
+    font-size: 35px;
+    color: #123b65;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: #777;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.about-text button {
+    padding: 13px 25px;
+    background: #3478f6;
+    color: white;
+    border: none;
+    border-radius: 7px;
+}
+
+/* PACKAGES */
+
+.packages {
+    background: #f0f7ff;
+}
+
+.package-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.package-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #0001;
+}
+
+.package-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.package-card div {
+    padding: 20px;
+}
+
+.package-card h3 {
+    color: #123b65;
+    margin-bottom: 12px;
+}
+
+.price {
+    color: #3478f6;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+.package-card button {
+    padding: 11px 20px;
+    background: #3478f6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* WHY CHOOSE US */
+
+.choose-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.choose-card {
+    text-align: center;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+.choose-card h3 {
+    color: #123b65;
+    margin: 15px 0;
+}
+
+/* REVIEWS */
+
+.reviews {
+    background: #eaf5ff;
+}
+
+.review-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.review-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+.review-card p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.review-card h4 {
+    color: #123b65;
+}
+
+/* NEWSLETTER */
+
+.newsletter {
+    background: linear-gradient(120deg, #087cc5, #174b9c);
+    text-align: center;
+    color: white;
+}
+
+.newsletter h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.newsletter p {
+    margin-bottom: 25px;
+}
+
+.newsletter input {
+    padding: 15px;
+    width: 300px;
+    border: none;
+    border-radius: 6px;
+}
+
+.newsletter button {
+    padding: 15px 25px;
+    background: #ffdc00;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* FOOTER */
+
+footer {
+    background: #092b4c;
+    color: white;
+    padding: 55px 8% 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+footer h3 {
+    margin-bottom: 20px;
+    color: #ffdc00;
+}
+
+footer p,
+footer a {
+    color: #ccc;
+    text-decoration: none;
+    line-height: 2;
+}
+
+footer a:hover {
+    color: white;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #456;
+    margin-top: 35px;
+    padding-top: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width: 900px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .destination-container,
+    .package-container,
+    .review-container,
+    .choose-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-container {
+        flex-direction: column;
+    }
+
+    .about-container img {
+        width: 100%;
+    }
+
+    .search-content {
+        flex-wrap: wrap;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    nav ul {
+        display: none;
+    }
+
+    .hero {
+        padding-top: 150px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .destination-container,
+    .package-container,
+    .review-container,
+    .choose-container,
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .search-content {
+        display: block;
+    }
+
+    .search-button {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .newsletter input {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+
+<nav>
+    <div class="logo">✈ Trip<span>ora</span></div>
+
+    <ul>
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="destinations.html">Tour List</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="contact.html">Services</a></li>
+    </ul>
+
+    <div class="login">
+        <button class="signup">Signup</button>
+        <button class="login-btn">Login</button>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+
+<div class="hero" id="home">
+
+    <h3>Book With Us!</h3>
+
+    <h1>
+        Explore the Beauty<br>
+        of <span>Journey</span>
+    </h1>
+
+    <p>
+        We live in a world that is full of beauty, charm and adventure.
+        There is no end to the adventures we can have if only we seek
+        them with our eyes open.
+    </p>
+
+    <div class="search-box">
+
+        <div class="tabs">
+            <div>✈ Flight</div>
+            <div>🏨 Hotels</div>
+            <div>⛵ Rent</div>
+        </div>
+
+        <div class="search-content">
+
+            <div class="search-field">
+                <h4>📍 Destination?</h4>
+                <input type="text" placeholder="Enter destination">
+            </div>
+
+            <div class="search-field">
+                <h4>📅 When Start?</h4>
+                <input type="date">
+            </div>
+
+            <div class="search-field">
+                <h4>👤 Peoples?</h4>
+                <select>
+                    <option>1 Person</option>
+                    <option>2 Peoples</option>
+                    <option>3 Peoples</option>
+                    <option>4 Peoples</option>
+                    <option>5 Peoples</option>
+                </select>
+            </div>
+
+            <button class="search-button">Search Now 🔍</button>
+
+        </div>
+    </div>
+</div>
+
+<!-- DESTINATIONS SECTION -->
+
+<section id="destinations">
+
+    <div class="section-title">
+        <h2>Popular Destinations</h2>
+        <p>Discover the most beautiful places around the world.</p>
+    </div>
+
+    <div class="destination-container">
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+            <div>
+                <h3>Maldives</h3>
+                <p>Enjoy beautiful beaches and crystal clear water.</p>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4">
+            <div>
+                <h3>Bali, Indonesia</h3>
+                <p>Explore nature, temples and tropical beauty.</p>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c">
+            <div>
+                <h3>Dubai</h3>
+                <p>Experience luxury shopping and amazing skyscrapers.</p>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a">
+            <div>
+                <h3>Paris, France</h3>
+                <p>Visit the city of love and beautiful architecture.</p>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86">
+            <div>
+                <h3>Thailand</h3>
+                <p>Enjoy island adventures and delicious food.</p>
+            </div>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1">
+            <div>
+                <h3>Switzerland</h3>
+                <p>Experience mountains, lakes and beautiful landscapes.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- SERVICES SECTION -->
+
+<section class="services" id="services">
+
+    <div class="section-title">
+        <h2>Our Services</h2>
+        <p>We provide everything you need for a perfect journey.</p>
+    </div>
+
+    <div class="service-container">
+
+        <div class="service-card">
+            <div class="icon">✈️</div>
+            <h3>Flight Booking</h3>
+            <p>Book affordable flight tickets easily.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">🏨</div>
+            <h3>Hotel Booking</h3>
+            <p>Find comfortable hotels at great prices.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">🚗</div>
+            <h3>Car Rental</h3>
+            <p>Travel freely with our rental services.</p>
+        </div>
+
+        <div class="service-card">
+            <div class="icon">🌍</div>
+            <h3>Tour Packages</h3>
+            <p>Explore exciting travel packages.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+    <div class="about-container">
+
+        <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828">
+
+        <div class="about-text">
+            <h2>Discover The World With Tripora</h2>
+
+            <p>
+                Welcome to Tripora, your trusted travel partner.
+                We believe travelling is not just about visiting
+                places, it is about creating beautiful memories.
+            </p>
+
+            <p>
+                Our mission is to make every journey comfortable,
+                affordable and unforgettable. We help you explore
+                amazing destinations and enjoy every moment.
+            </p>
+
+            <button>Read More</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- TOUR PACKAGES -->
+
+<section class="packages" id="packages">
+
+    <div class="section-title">
+        <h2>Our Best Tour Packages</h2>
+        <p>Choose your favourite destination and start travelling.</p>
+    </div>
+
+    <div class="package-container">
+
+        <div class="package-card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+            <div>
+                <h3>Maldives Holiday</h3>
+                <p>5 Days / 4 Nights</p>
+                <p class="price">₹25,000 / Person</p>
+                <button>Book Now</button>
+            </div>
+        </div>
+
+        <div class="package-card">
+            <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4">
+            <div>
+                <h3>Bali Adventure</h3>
+                <p>6 Days / 5 Nights</p>
+                <p class="price">₹35,000 / Person</p>
+                <button>Book Now</button>
+            </div>
+        </div>
+
+        <div class="package-card">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c">
+            <div>
+                <h3>Dubai Tour</h3>
+                <p>4 Days / 3 Nights</p>
+                <p class="price">₹30,000 / Person</p>
+                <button>Book Now</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section>
+
+    <div class="section-title">
+        <h2>Why Choose Us?</h2>
+        <p>We make your travel experience special.</p>
+    </div>
+
+    <div class="choose-container">
+
+        <div class="choose-card">
+            <div class="icon">💰</div>
+            <h3>Affordable Prices</h3>
+            <p>Enjoy the best travel deals at reasonable prices.</p>
+        </div>
+
+        <div class="choose-card">
+            <div class="icon">🛡️</div>
+            <h3>Safe Travel</h3>
+            <p>Your comfort and safety are our priorities.</p>
+        </div>
+
+        <div class="choose-card">
+            <div class="icon">🎧</div>
+            <h3>24/7 Support</h3>
+            <p>Our team is always ready to help you.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CUSTOMER REVIEWS -->
+
+<section class="reviews" id="reviews">
+
+    <div class="section-title">
+        <h2>What Our Customers Say</h2>
+        <p>Read experiences shared by our happy travellers.</p>
+    </div>
+
+    <div class="review-container">
+
+        <div class="review-card">
+            <p>
+                "Tripora made our holiday wonderful.
+                Everything was perfectly arranged.
+                Highly recommended!"
+            </p>
+            <h4>⭐⭐⭐⭐⭐</h4>
+            <h4>Rahul Sharma</h4>
+        </div>
+
+        <div class="review-card">
+            <p>
+                "Amazing experience! The hotel and travel
+                arrangements were excellent."
+            </p>
+            <h4>⭐⭐⭐⭐⭐</h4>
+            <h4>Priya Patil</h4>
+        </div>
+
+        <div class="review-card">
+            <p>
+                "Affordable packages and beautiful destinations.
+                I enjoyed every moment of my trip."
+            </p>
+            <h4>⭐⭐⭐⭐⭐</h4>
+            <h4>Amit Verma</h4>
+        </div>
+
+    </div>
+</section>
+
+<!-- NEWSLETTER -->
+
+<section class="newsletter">
+
+    <h2>Subscribe To Our Newsletter</h2>
+
+    <p>
+        Get the latest travel updates, special offers and
+        exciting holiday packages.
+    </p>
+
+    <input type="email" placeholder="Enter your email address">
+    <button>Subscribe</button>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <div>
+            <h3>Tripora</h3>
+            <p>
+                Your trusted partner for exploring
+                the world and creating unforgettable memories.
+            </p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <p><a href="homepage.html">Home</a></p>
+            <p><a href="about.html">About Us</a></p>
+            <p><a href="destinations.html">Destinations</a></p>
+            <p><a href="packages.html">Packages</a></p>
+            <p><a href="contact.html">contact</a></p>
+        </div>
+
+        <div>
+            <h3>Our Services</h3>
+            <p>Flight Booking</p>
+            <p>Hotel Booking</p>
+            <p>Car Rental</p>
+            <p>Tour Packages</p>
+        </div>
+
+        <div>
+            <h3>Contact Us</h3>
+            <p>Email: tripora@gmail.com</p>
+            <p>Phone: +91 9876543210</p>
+            <p>Location: Pune, India</p>
+            <p>Instagram | Facebook</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        <p>© 2026 Tripora Tours & Travels. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+</body>
+</html>
